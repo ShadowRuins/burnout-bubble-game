@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Burnout Bubble</title>
+    <link rel="icon" type="image/png" href="media\pictures\burnout.jpg" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Burnout Bubble</h1>
+      <p class="subtitle">
+        Complete tasks, but do not let your energy collapse.
+      </p>
+
+      <div class="top-bar">
+        <div class="stat-box">
+          <span>Task Progress</span>
+          <strong id="score">0</strong>
+        </div>
+
+        <div class="stat-box">
+          <span>Time</span>
+          <strong id="time">60</strong>
+        </div>
+      </div>
+
+      <div class="energy-section">
+        <div class="energy-label-row">
+          <span>Energy</span>
+          <span id="energyText">100%</span>
+        </div>
+        <div class="energy-bar">
+          <div id="energyFill" class="energy-fill"></div>
+        </div>
+      </div>
+
+      <div id="warning" class="warning"></div>
+
+      <div id="gameArea" class="game-area">
+        <div id="warningLayer" class="warning-layer"></div>
+
+        <div id="startOverlay" class="overlay">
+          <h2>Stay productive without burning out</h2>
+          <p>
+            Click task bubbles to finish them. Take break bubbles to recover
+            energy. You can skip a task if needed, but your task progress will
+            drop.
+          </p>
+          <button id="startBtn">Start Game</button>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button id="skipBtn" disabled>Skip Task</button>
+        <button id="restartBtn" disabled>Restart</button>
+      </div>
+
+      <div id="endMessage" class="end-message"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
